@@ -13,5 +13,12 @@ namespace OliveBranchBakes
             branchForm.Show();
             this.Hide();
         }
+
+        private void btnHuntsville_Click(object sender, EventArgs e)
+        {
+            var branchForm = new OliveBranchBakes.Branches.Huntsville.Forms.WelcomeForm();
+            branchForm.Show();
+            this.Hide();
+        }
     }
 }

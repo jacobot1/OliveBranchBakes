@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             btnMontgomery = new Button();
+            btnHuntsville = new Button();
             SuspendLayout();
             // 
             // btnMontgomery
@@ -41,11 +42,22 @@
             btnMontgomery.UseVisualStyleBackColor = true;
             btnMontgomery.Click += btnMontgomery_Click;
             // 
+            // btnHuntsville
+            // 
+            btnHuntsville.Location = new Point(328, 371);
+            btnHuntsville.Name = "btnHuntsville";
+            btnHuntsville.Size = new Size(159, 23);
+            btnHuntsville.TabIndex = 1;
+            btnHuntsville.Text = "Huntsville Form";
+            btnHuntsville.UseVisualStyleBackColor = true;
+            btnHuntsville.Click += btnHuntsville_Click;
+            // 
             // AdminConsole
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(btnHuntsville);
             Controls.Add(btnMontgomery);
             Name = "AdminConsole";
             Text = "Form1";
@@ -55,5 +67,6 @@
         #endregion
 
         private Button btnMontgomery;
+        private Button btnHuntsville;
     }
 }
