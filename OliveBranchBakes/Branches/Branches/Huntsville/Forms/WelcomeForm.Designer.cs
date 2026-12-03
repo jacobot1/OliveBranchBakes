@@ -35,9 +35,9 @@
             // 
             // btnPlaceOrder
             // 
-            btnPlaceOrder.BackColor = Color.BlanchedAlmond;
+            btnPlaceOrder.BackColor = Color.Firebrick;
             btnPlaceOrder.FlatStyle = FlatStyle.Flat;
-            btnPlaceOrder.ForeColor = Color.SaddleBrown;
+            btnPlaceOrder.ForeColor = Color.White;
             btnPlaceOrder.Location = new Point(59, 35);
             btnPlaceOrder.Margin = new Padding(2);
             btnPlaceOrder.Name = "btnPlaceOrder";
@@ -49,9 +49,9 @@
             // 
             // btnAdminPortal
             // 
-            btnAdminPortal.BackColor = Color.BlanchedAlmond;
+            btnAdminPortal.BackColor = Color.Firebrick;
             btnAdminPortal.FlatStyle = FlatStyle.Flat;
-            btnAdminPortal.ForeColor = Color.SaddleBrown;
+            btnAdminPortal.ForeColor = Color.White;
             btnAdminPortal.Location = new Point(239, 35);
             btnAdminPortal.Margin = new Padding(2);
             btnAdminPortal.Name = "btnAdminPortal";
@@ -63,9 +63,9 @@
             // 
             // button1
             // 
-            button1.BackColor = Color.BlanchedAlmond;
+            button1.BackColor = Color.Firebrick;
             button1.FlatStyle = FlatStyle.Flat;
-            button1.ForeColor = Color.SaddleBrown;
+            button1.ForeColor = Color.White;
             button1.Location = new Point(151, 129);
             button1.Margin = new Padding(2);
             button1.Name = "button1";
@@ -79,7 +79,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.BlanchedAlmond;
+            BackColor = Color.FromArgb(205, 77, 76);
             ClientSize = new Size(405, 176);
             Controls.Add(button1);
             Controls.Add(btnAdminPortal);

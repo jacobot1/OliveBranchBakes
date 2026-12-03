@@ -66,7 +66,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.SaddleBrown;
+            label1.ForeColor = Color.White;
             label1.Location = new Point(557, 116);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
@@ -76,9 +76,9 @@
             // 
             // btnPlaceOrder
             // 
-            btnPlaceOrder.BackColor = Color.BlanchedAlmond;
+            btnPlaceOrder.BackColor = Color.Firebrick;
             btnPlaceOrder.FlatStyle = FlatStyle.Flat;
-            btnPlaceOrder.ForeColor = Color.SaddleBrown;
+            btnPlaceOrder.ForeColor = Color.White;
             btnPlaceOrder.Location = new Point(426, 295);
             btnPlaceOrder.Margin = new Padding(2);
             btnPlaceOrder.Name = "btnPlaceOrder";
@@ -128,9 +128,9 @@
             // 
             // buttonAdd
             // 
-            buttonAdd.BackColor = Color.BlanchedAlmond;
+            buttonAdd.BackColor = Color.Firebrick;
             buttonAdd.FlatStyle = FlatStyle.Flat;
-            buttonAdd.ForeColor = Color.SaddleBrown;
+            buttonAdd.ForeColor = Color.White;
             buttonAdd.Location = new Point(11, 295);
             buttonAdd.Margin = new Padding(2);
             buttonAdd.Name = "buttonAdd";
@@ -142,9 +142,9 @@
             // 
             // buttonRemove
             // 
-            buttonRemove.BackColor = Color.BlanchedAlmond;
+            buttonRemove.BackColor = Color.Firebrick;
             buttonRemove.FlatStyle = FlatStyle.Flat;
-            buttonRemove.ForeColor = Color.SaddleBrown;
+            buttonRemove.ForeColor = Color.White;
             buttonRemove.Location = new Point(102, 295);
             buttonRemove.Margin = new Padding(2);
             buttonRemove.Name = "buttonRemove";
@@ -157,7 +157,7 @@
             // labelTotal
             // 
             labelTotal.AutoSize = true;
-            labelTotal.ForeColor = Color.SaddleBrown;
+            labelTotal.ForeColor = Color.White;
             labelTotal.Location = new Point(517, 69);
             labelTotal.Margin = new Padding(2, 0, 2, 0);
             labelTotal.Name = "labelTotal";
@@ -168,7 +168,7 @@
             // labelSubtotal
             // 
             labelSubtotal.AutoSize = true;
-            labelSubtotal.ForeColor = Color.SaddleBrown;
+            labelSubtotal.ForeColor = Color.White;
             labelSubtotal.Location = new Point(517, 9);
             labelSubtotal.Margin = new Padding(2, 0, 2, 0);
             labelSubtotal.Name = "labelSubtotal";
@@ -179,7 +179,7 @@
             // labelTaxAmt
             // 
             labelTaxAmt.AutoSize = true;
-            labelTaxAmt.ForeColor = Color.SaddleBrown;
+            labelTaxAmt.ForeColor = Color.White;
             labelTaxAmt.Location = new Point(517, 40);
             labelTaxAmt.Margin = new Padding(2, 0, 2, 0);
             labelTaxAmt.Name = "labelTaxAmt";
@@ -189,9 +189,9 @@
             // 
             // buttonClear
             // 
-            buttonClear.BackColor = Color.BlanchedAlmond;
+            buttonClear.BackColor = Color.Firebrick;
             buttonClear.FlatStyle = FlatStyle.Flat;
-            buttonClear.ForeColor = Color.SaddleBrown;
+            buttonClear.ForeColor = Color.White;
             buttonClear.Location = new Point(197, 295);
             buttonClear.Margin = new Padding(2);
             buttonClear.Name = "buttonClear";
@@ -204,7 +204,7 @@
             // labelPickup
             // 
             labelPickup.AutoSize = true;
-            labelPickup.ForeColor = Color.SaddleBrown;
+            labelPickup.ForeColor = Color.White;
             labelPickup.Location = new Point(518, 93);
             labelPickup.Name = "labelPickup";
             labelPickup.Size = new Size(116, 15);
@@ -222,7 +222,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.SaddleBrown;
+            label2.ForeColor = Color.White;
             label2.Location = new Point(610, 168);
             label2.Name = "label2";
             label2.Size = new Size(41, 15);
@@ -233,7 +233,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.BlanchedAlmond;
+            BackColor = Color.FromArgb(205, 77, 76);
             ClientSize = new Size(756, 403);
             Controls.Add(label2);
             Controls.Add(textBoxNotes);

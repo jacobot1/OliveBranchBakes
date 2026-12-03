@@ -38,10 +38,10 @@
             // 
             // dataGridView1
             // 
-            dataGridView1.BackgroundColor = Color.Goldenrod;
+            dataGridView1.BackgroundColor = Color.White;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Location = new Point(8, 31);
-            dataGridView1.Margin = new Padding(2, 2, 2, 2);
+            dataGridView1.Margin = new Padding(2);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 62;
             dataGridView1.Size = new Size(252, 135);
@@ -50,7 +50,8 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.SaddleBrown;
+            label1.BackColor = Color.FromArgb(205, 77, 76);
+            label1.ForeColor = Color.White;
             label1.Location = new Point(85, 5);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
@@ -60,11 +61,11 @@
             // 
             // button1
             // 
-            button1.BackColor = Color.BlanchedAlmond;
+            button1.BackColor = Color.Firebrick;
             button1.FlatStyle = FlatStyle.Flat;
-            button1.ForeColor = Color.SaddleBrown;
+            button1.ForeColor = Color.White;
             button1.Location = new Point(319, 80);
-            button1.Margin = new Padding(2, 2, 2, 2);
+            button1.Margin = new Padding(2);
             button1.Name = "button1";
             button1.Size = new Size(97, 47);
             button1.TabIndex = 2;
@@ -73,11 +74,11 @@
             // 
             // button2
             // 
-            button2.BackColor = Color.BlanchedAlmond;
+            button2.BackColor = Color.Firebrick;
             button2.FlatStyle = FlatStyle.Flat;
-            button2.ForeColor = Color.SaddleBrown;
+            button2.ForeColor = Color.White;
             button2.Location = new Point(319, 131);
-            button2.Margin = new Padding(2, 2, 2, 2);
+            button2.Margin = new Padding(2);
             button2.Name = "button2";
             button2.Size = new Size(97, 34);
             button2.TabIndex = 3;
@@ -87,11 +88,11 @@
             // 
             // button3
             // 
-            button3.BackColor = Color.BlanchedAlmond;
+            button3.BackColor = Color.Firebrick;
             button3.FlatStyle = FlatStyle.Flat;
-            button3.ForeColor = Color.SaddleBrown;
+            button3.ForeColor = Color.White;
             button3.Location = new Point(319, 31);
-            button3.Margin = new Padding(2, 2, 2, 2);
+            button3.Margin = new Padding(2);
             button3.Name = "button3";
             button3.Size = new Size(97, 37);
             button3.TabIndex = 4;
@@ -102,14 +103,15 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.BlanchedAlmond;
+            BackColor = Color.FromArgb(205, 77, 76);
             ClientSize = new Size(452, 200);
             Controls.Add(button3);
             Controls.Add(button2);
             Controls.Add(button1);
             Controls.Add(label1);
             Controls.Add(dataGridView1);
-            Margin = new Padding(2, 2, 2, 2);
+            ForeColor = Color.White;
+            Margin = new Padding(2);
             Name = "AdminInfo";
             Text = "Admin Info";
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();

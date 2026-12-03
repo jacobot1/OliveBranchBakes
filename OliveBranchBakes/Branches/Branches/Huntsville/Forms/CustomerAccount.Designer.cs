@@ -46,7 +46,7 @@
             // 
             // textBoxNumber
             // 
-            textBoxNumber.BackColor = Color.BlanchedAlmond;
+            textBoxNumber.BackColor = Color.FromArgb(205, 77, 76);
             textBoxNumber.ForeColor = Color.SaddleBrown;
             textBoxNumber.Location = new Point(117, 35);
             textBoxNumber.Margin = new Padding(2);
@@ -56,7 +56,7 @@
             // 
             // textBoxEmail
             // 
-            textBoxEmail.BackColor = Color.BlanchedAlmond;
+            textBoxEmail.BackColor = Color.FromArgb(205, 77, 76);
             textBoxEmail.ForeColor = Color.SaddleBrown;
             textBoxEmail.Location = new Point(117, 59);
             textBoxEmail.Margin = new Padding(2);
@@ -66,7 +66,7 @@
             // 
             // textBoxPassword
             // 
-            textBoxPassword.BackColor = Color.BlanchedAlmond;
+            textBoxPassword.BackColor = Color.FromArgb(205, 77, 76);
             textBoxPassword.ForeColor = Color.SaddleBrown;
             textBoxPassword.Location = new Point(117, 83);
             textBoxPassword.Margin = new Padding(2);
@@ -77,6 +77,7 @@
             // label1
             // 
             label1.AutoSize = true;
+            label1.ForeColor = Color.White;
             label1.Location = new Point(8, 37);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
@@ -87,6 +88,7 @@
             // label2
             // 
             label2.AutoSize = true;
+            label2.ForeColor = Color.White;
             label2.Location = new Point(8, 61);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
@@ -97,6 +99,7 @@
             // label3
             // 
             label3.AutoSize = true;
+            label3.ForeColor = Color.White;
             label3.Location = new Point(8, 85);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
@@ -106,8 +109,9 @@
             // 
             // buttonSignIn
             // 
-            buttonSignIn.BackColor = Color.BlanchedAlmond;
+            buttonSignIn.BackColor = Color.Firebrick;
             buttonSignIn.FlatStyle = FlatStyle.Flat;
+            buttonSignIn.ForeColor = Color.White;
             buttonSignIn.Location = new Point(117, 113);
             buttonSignIn.Margin = new Padding(2);
             buttonSignIn.Name = "buttonSignIn";
@@ -120,7 +124,8 @@
             // linkLabel1
             // 
             linkLabel1.AutoSize = true;
-            linkLabel1.LinkColor = Color.IndianRed;
+            linkLabel1.DisabledLinkColor = Color.Blue;
+            linkLabel1.LinkColor = Color.DarkBlue;
             linkLabel1.Location = new Point(148, 142);
             linkLabel1.Margin = new Padding(2, 0, 2, 0);
             linkLabel1.Name = "linkLabel1";
@@ -159,8 +164,9 @@
             // 
             // buttonSignUp
             // 
-            buttonSignUp.BackColor = Color.BlanchedAlmond;
+            buttonSignUp.BackColor = Color.Firebrick;
             buttonSignUp.FlatStyle = FlatStyle.Flat;
+            buttonSignUp.ForeColor = Color.White;
             buttonSignUp.Location = new Point(217, 113);
             buttonSignUp.Margin = new Padding(2);
             buttonSignUp.Name = "buttonSignUp";
@@ -173,6 +179,7 @@
             // label4
             // 
             label4.AutoSize = true;
+            label4.ForeColor = Color.White;
             label4.Location = new Point(440, 17);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
@@ -184,7 +191,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.BlanchedAlmond;
+            BackColor = Color.FromArgb(205, 77, 76);
             ClientSize = new Size(669, 281);
             Controls.Add(label4);
             Controls.Add(buttonSignUp);
@@ -197,7 +204,7 @@
             Controls.Add(textBoxPassword);
             Controls.Add(textBoxEmail);
             Controls.Add(textBoxNumber);
-            ForeColor = Color.SaddleBrown;
+            ForeColor = Color.White;
             Margin = new Padding(2);
             Name = "CustomerAccount";
             Text = "Account";

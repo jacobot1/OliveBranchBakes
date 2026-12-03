@@ -163,7 +163,8 @@
             // 
             // buttonAddCart
             // 
-            buttonAddCart.BackColor = Color.BlanchedAlmond;
+            buttonAddCart.BackColor = Color.Firebrick;
+            buttonAddCart.ForeColor = Color.White;
             buttonAddCart.Location = new Point(464, 88);
             buttonAddCart.Margin = new Padding(2);
             buttonAddCart.Name = "buttonAddCart";
@@ -238,7 +239,8 @@
             // 
             // buttonDelSaved
             // 
-            buttonDelSaved.BackColor = Color.BlanchedAlmond;
+            buttonDelSaved.BackColor = Color.Firebrick;
+            buttonDelSaved.ForeColor = Color.White;
             buttonDelSaved.Location = new Point(464, 229);
             buttonDelSaved.Margin = new Padding(2);
             buttonDelSaved.Name = "buttonDelSaved";
@@ -250,7 +252,8 @@
             // 
             // buttonSaveOrder
             // 
-            buttonSaveOrder.BackColor = Color.BlanchedAlmond;
+            buttonSaveOrder.BackColor = Color.Firebrick;
+            buttonSaveOrder.ForeColor = Color.White;
             buttonSaveOrder.Location = new Point(464, 159);
             buttonSaveOrder.Margin = new Padding(2);
             buttonSaveOrder.Name = "buttonSaveOrder";
@@ -262,7 +265,8 @@
             // 
             // buttonApply
             // 
-            buttonApply.BackColor = Color.BlanchedAlmond;
+            buttonApply.BackColor = Color.Firebrick;
+            buttonApply.ForeColor = Color.White;
             buttonApply.Location = new Point(462, 300);
             buttonApply.Margin = new Padding(2);
             buttonApply.Name = "buttonApply";
@@ -276,7 +280,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.BlanchedAlmond;
+            BackColor = Color.FromArgb(205, 77, 76);
             ClientSize = new Size(625, 435);
             Controls.Add(buttonApply);
             Controls.Add(buttonSaveOrder);
@@ -286,7 +290,7 @@
             Controls.Add(label1);
             Controls.Add(comboBoxCategory);
             Controls.Add(toolStrip1);
-            ForeColor = Color.SaddleBrown;
+            ForeColor = Color.White;
             Margin = new Padding(2);
             Name = "CustomerOrdering";
             Text = "Order";

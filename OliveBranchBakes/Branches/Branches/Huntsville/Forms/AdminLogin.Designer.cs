@@ -41,7 +41,8 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.ForeColor = Color.SaddleBrown;
+            label1.BackColor = Color.FromArgb(205, 77, 76);
+            label1.ForeColor = Color.White;
             label1.Location = new Point(14, 25);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
@@ -52,7 +53,8 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = Color.SaddleBrown;
+            label2.BackColor = Color.FromArgb(205, 77, 76);
+            label2.ForeColor = Color.White;
             label2.Location = new Point(8, 49);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
@@ -63,7 +65,8 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = Color.SaddleBrown;
+            label3.BackColor = Color.FromArgb(205, 77, 76);
+            label3.ForeColor = Color.White;
             label3.Location = new Point(22, 77);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
@@ -73,44 +76,44 @@
             // 
             // textBox1
             // 
-            textBox1.BackColor = Color.BlanchedAlmond;
+            textBox1.BackColor = Color.FromArgb(205, 77, 76);
             textBox1.BorderStyle = BorderStyle.FixedSingle;
-            textBox1.ForeColor = Color.SaddleBrown;
+            textBox1.ForeColor = Color.White;
             textBox1.Location = new Point(118, 23);
-            textBox1.Margin = new Padding(2, 2, 2, 2);
+            textBox1.Margin = new Padding(2);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(106, 23);
             textBox1.TabIndex = 3;
             // 
             // textBox2
             // 
-            textBox2.BackColor = Color.BlanchedAlmond;
+            textBox2.BackColor = Color.FromArgb(205, 77, 76);
             textBox2.BorderStyle = BorderStyle.FixedSingle;
-            textBox2.ForeColor = Color.SaddleBrown;
+            textBox2.ForeColor = Color.White;
             textBox2.Location = new Point(118, 75);
-            textBox2.Margin = new Padding(2, 2, 2, 2);
+            textBox2.Margin = new Padding(2);
             textBox2.Name = "textBox2";
             textBox2.Size = new Size(106, 23);
             textBox2.TabIndex = 4;
             // 
             // textBox3
             // 
-            textBox3.BackColor = Color.BlanchedAlmond;
+            textBox3.BackColor = Color.FromArgb(205, 77, 76);
             textBox3.BorderStyle = BorderStyle.FixedSingle;
-            textBox3.ForeColor = Color.SaddleBrown;
+            textBox3.ForeColor = Color.White;
             textBox3.Location = new Point(118, 50);
-            textBox3.Margin = new Padding(2, 2, 2, 2);
+            textBox3.Margin = new Padding(2);
             textBox3.Name = "textBox3";
             textBox3.Size = new Size(106, 23);
             textBox3.TabIndex = 5;
             // 
             // btnSignIn
             // 
-            btnSignIn.BackColor = Color.BlanchedAlmond;
+            btnSignIn.BackColor = Color.Firebrick;
             btnSignIn.FlatStyle = FlatStyle.Flat;
-            btnSignIn.ForeColor = Color.SaddleBrown;
+            btnSignIn.ForeColor = Color.White;
             btnSignIn.Location = new Point(132, 103);
-            btnSignIn.Margin = new Padding(2, 2, 2, 2);
+            btnSignIn.Margin = new Padding(2);
             btnSignIn.Name = "btnSignIn";
             btnSignIn.Size = new Size(78, 25);
             btnSignIn.TabIndex = 6;
@@ -121,7 +124,7 @@
             // linkLabel1
             // 
             linkLabel1.AutoSize = true;
-            linkLabel1.LinkColor = Color.IndianRed;
+            linkLabel1.LinkColor = Color.DarkBlue;
             linkLabel1.Location = new Point(90, 138);
             linkLabel1.Margin = new Padding(2, 0, 2, 0);
             linkLabel1.Name = "linkLabel1";
@@ -135,7 +138,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.BlanchedAlmond;
+            BackColor = Color.FromArgb(205, 77, 76);
             ClientSize = new Size(324, 178);
             Controls.Add(linkLabel1);
             Controls.Add(btnSignIn);
@@ -145,8 +148,8 @@
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
-            ForeColor = Color.SaddleBrown;
-            Margin = new Padding(2, 2, 2, 2);
+            ForeColor = Color.White;
+            Margin = new Padding(2);
             Name = "AdminLogin";
             Text = "AdminLogin";
             ResumeLayout(false);
