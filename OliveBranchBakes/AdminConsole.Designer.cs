@@ -30,6 +30,8 @@
         {
             btnMontgomery = new Button();
             btnHuntsville = new Button();
+            label1 = new Label();
+            label2 = new Label();
             SuspendLayout();
             // 
             // btnMontgomery
@@ -44,7 +46,7 @@
             // 
             // btnHuntsville
             // 
-            btnHuntsville.Location = new Point(328, 371);
+            btnHuntsville.Location = new Point(335, 371);
             btnHuntsville.Name = "btnHuntsville";
             btnHuntsville.Size = new Size(159, 23);
             btnHuntsville.TabIndex = 1;
@@ -52,21 +54,45 @@
             btnHuntsville.UseVisualStyleBackColor = true;
             btnHuntsville.Click += btnHuntsville_Click;
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 27.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Location = new Point(319, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(175, 50);
+            label1.TabIndex = 2;
+            label1.Text = "Team J^3";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(358, 59);
+            label2.Name = "label2";
+            label2.Size = new Size(97, 15);
+            label2.TabIndex = 3;
+            label2.Text = "Theme: Alabama";
+            // 
             // AdminConsole
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(label2);
+            Controls.Add(label1);
             Controls.Add(btnHuntsville);
             Controls.Add(btnMontgomery);
             Name = "AdminConsole";
             Text = "Form1";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
         private Button btnMontgomery;
         private Button btnHuntsville;
+        private Label label1;
+        private Label label2;
     }
 }

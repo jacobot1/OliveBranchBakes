@@ -31,6 +31,7 @@
             btnPlaceOrder = new Button();
             btnAdminPortal = new Button();
             button1 = new Button();
+            label1 = new Label();
             SuspendLayout();
             // 
             // btnPlaceOrder
@@ -75,12 +76,23 @@
             button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.ForeColor = Color.White;
+            label1.Location = new Point(96, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(215, 15);
+            label1.TabIndex = 3;
+            label1.Text = "Olive Branch Bakes: Huntsville Location";
+            // 
             // WelcomeForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(205, 77, 76);
             ClientSize = new Size(405, 176);
+            Controls.Add(label1);
             Controls.Add(button1);
             Controls.Add(btnAdminPortal);
             Controls.Add(btnPlaceOrder);
@@ -88,6 +100,7 @@
             Name = "WelcomeForm";
             Text = "Welcome";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -95,5 +108,6 @@
         private Button btnPlaceOrder;
         private Button btnAdminPortal;
         private Button button1;
+        private Label label1;
     }
 }
