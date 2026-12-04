@@ -15,37 +15,8 @@ namespace OliveBranchBakes.Branches.Montgomery.Forms
         public OrderSummaryForm()
         {
             InitializeComponent();
-            ApplyTheme();
             LoadPrototypeSummary();
-        }
-
-        private void ApplyTheme()
-        {
-            this.BackColor = BakeryTheme.Cream;
-
-            lblTitle.Font = BakeryTheme.HeaderFont;
-            lblTitle.ForeColor = BakeryTheme.WarmBrown;
-
-            lblItemsHeading.Font = BakeryTheme.SubHeaderFont;
-            lblItemsHeading.ForeColor = BakeryTheme.WarmBrown;
-
-            pnlAllergyAlert.BackColor = BakeryTheme.LightBeige;
-            lblAllergyAlertText.Font = BakeryTheme.ButtonFont;
-            lblAllergyAlertText.ForeColor = BakeryTheme.DangerAlert;
-
-            lblPickupNotice.Font = BakeryTheme.BodyFont;
-            lblPickupNotice.ForeColor = BakeryTheme.WarmBrown;
-
-            lblFinalTotal.Font = BakeryTheme.SubHeaderFont;
-            lblFinalTotal.ForeColor = BakeryTheme.WarmBrown;
-
-            btnBackToEdit.BackColor = BakeryTheme.WarmBrown;
-            btnBackToEdit.ForeColor = Color.White;
-            btnBackToEdit.Font = BakeryTheme.ButtonFont;
-
-            btnConfirmOrder.BackColor = BakeryTheme.OliveGreen;
-            btnConfirmOrder.ForeColor = Color.White;
-            btnConfirmOrder.Font = BakeryTheme.ButtonFont;
+            BakeryTheme.ApplyTheme(this);
         }
 
         //Placeholder values just to show that it works, will update later on

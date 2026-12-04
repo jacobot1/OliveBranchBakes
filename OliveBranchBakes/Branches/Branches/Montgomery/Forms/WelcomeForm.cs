@@ -15,39 +15,15 @@ namespace OliveBranchBakes.Branches.Montgomery.Forms
         public WelcomeForm()
         {
             InitializeComponent();
-            ApplyTheme();
-        }
-
-        private void ApplyTheme()
-        {
-            this.BackColor = BakeryTheme.Cream;
             this.StartPosition = FormStartPosition.CenterScreen;
+            BakeryTheme.ApplyTheme(this);
 
-            lblTitle.Font = BakeryTheme.HeaderFont;
-            lblTitle.ForeColor = BakeryTheme.WarmBrown;
-            lblTitle.Top = 45;
-            lblTitle.Left = (this.ClientSize.Width - lblTitle.Width) / 2;
-
-            lblSubtitle.Font = BakeryTheme.SubHeaderFont;
-            lblSubtitle.ForeColor = BakeryTheme.WarmBrown;
-            lblSubtitle.Top = 95;
-            lblSubtitle.Left = (this.ClientSize.Width - lblSubtitle.Width) / 2;
-
-            btnStartOrder.BackColor = BakeryTheme.OliveGreen;
-            btnStartOrder.ForeColor = Color.White;
-            btnStartOrder.Font = BakeryTheme.ButtonFont;
-
-            btnCustomerAccount.BackColor = BakeryTheme.WarmBrown;
-            btnCustomerAccount.ForeColor = Color.White;
-            btnCustomerAccount.Font = BakeryTheme.ButtonFont;
-
-            btnProjectInfo.BackColor = BakeryTheme.LightBeige;
-            btnProjectInfo.ForeColor = BakeryTheme.WarmBrown;
-            btnProjectInfo.Font = BakeryTheme.ButtonFont;
-
-            btnAdminPortal.BackColor = BakeryTheme.HoneyGold;
-            btnAdminPortal.ForeColor = BakeryTheme.WarmBrown;
-            btnAdminPortal.Font = BakeryTheme.ButtonFont;
+            //back to console button alterations
+            btnBackToConsole.Height = btnAdminPortal.Height;
+            btnBackToConsole.Width = 220;
+            btnBackToConsole.Top = btnAdminPortal.Top;
+            btnBackToConsole.Left = (this.ClientSize.Width - btnBackToConsole.Width) / 2;
+            btnBackToConsole.Font = BakeryTheme.ButtonFont;
         }
 
         private void btnStartOrder_Click(object sender, EventArgs e)

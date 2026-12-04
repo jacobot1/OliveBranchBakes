@@ -15,38 +15,8 @@ namespace OliveBranchBakes.Branches.Montgomery.Forms
         public AdminConsoleForm()
         {
             InitializeComponent();
-            ApplyTheme();
+            BakeryTheme.ApplyTheme(this);
             LoadQueue();
-        }
-
-        private void ApplyTheme()
-        {
-            this.BackColor = BakeryTheme.Cream;
-
-            lblTitle.Font = BakeryTheme.HeaderFont;
-            lblTitle.ForeColor = BakeryTheme.WarmBrown;
-
-            lblSubtitle.Font = BakeryTheme.BodyFont;
-            lblSubtitle.ForeColor = BakeryTheme.WarmBrown;
-
-            lblQueue.Font = BakeryTheme.SubHeaderFont;
-            lblQueue.ForeColor = BakeryTheme.WarmBrown;
-
-            btnMarkReady.BackColor = BakeryTheme.OliveGreen;
-            btnMarkReady.ForeColor = Color.White;
-            btnMarkReady.Font = BakeryTheme.ButtonFont;
-
-            btnAllergyFilter.BackColor = BakeryTheme.DangerAlert;
-            btnAllergyFilter.ForeColor = Color.White;
-            btnAllergyFilter.Font = BakeryTheme.ButtonFont;
-
-            btnResetQueue.BackColor = BakeryTheme.HoneyGold;
-            btnResetQueue.ForeColor = BakeryTheme.WarmBrown;
-            btnResetQueue.Font = BakeryTheme.ButtonFont;
-
-            btnLogout.BackColor = BakeryTheme.WarmBrown;
-            btnLogout.ForeColor = Color.White;
-            btnLogout.Font = BakeryTheme.ButtonFont;
         }
 
         private void LoadQueue()

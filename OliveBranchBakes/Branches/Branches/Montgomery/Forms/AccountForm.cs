@@ -15,35 +15,7 @@ namespace OliveBranchBakes.Branches.Montgomery.Forms
         public AccountForm()
         {
             InitializeComponent();
-            ApplyTheme();
-        }
-
-        private void ApplyTheme()
-        {
-            this.BackColor = BakeryTheme.Cream;
-
-            lblTitle.Font = BakeryTheme.HeaderFont;
-            lblTitle.ForeColor = BakeryTheme.WarmBrown;
-
-            lblName.Font = BakeryTheme.BodyFont;
-            lblName.ForeColor = BakeryTheme.WarmBrown;
-
-            lblPhone.Font = BakeryTheme.BodyFont;
-            lblPhone.ForeColor = BakeryTheme.WarmBrown;
-
-            lblEmail.Font = BakeryTheme.BodyFont;
-            lblEmail.ForeColor = BakeryTheme.WarmBrown;
-
-            lblAllergies.Font = BakeryTheme.BodyFont;
-            lblAllergies.ForeColor = BakeryTheme.DangerAlert;
-
-            btnSaveProfile.BackColor = BakeryTheme.OliveGreen;
-            btnSaveProfile.ForeColor = Color.White;
-            btnSaveProfile.Font = BakeryTheme.ButtonFont;
-
-            btnCancel.BackColor = BakeryTheme.WarmBrown;
-            btnCancel.ForeColor = Color.White;
-            btnCancel.Font = BakeryTheme.ButtonFont;
+            BakeryTheme.ApplyTheme(this);
         }
 
         private void btnSaveProfile_Click(object sender, EventArgs e)

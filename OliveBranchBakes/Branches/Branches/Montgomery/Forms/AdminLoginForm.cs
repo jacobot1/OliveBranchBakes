@@ -15,29 +15,7 @@ namespace OliveBranchBakes.Branches.Montgomery.Forms
         public AdminLoginForm()
         {
             InitializeComponent();
-            ApplyTheme();
-        }
-
-        private void ApplyTheme()
-        {
-            this.BackColor = BakeryTheme.Cream;
-
-            lblTitle.Font = BakeryTheme.HeaderFont;
-            lblTitle.ForeColor = BakeryTheme.WarmBrown;
-
-            lblUsername.Font = BakeryTheme.BodyFont;
-            lblUsername.ForeColor = BakeryTheme.WarmBrown;
-
-            lblPassword.Font = BakeryTheme.BodyFont;
-            lblPassword.ForeColor = BakeryTheme.WarmBrown;
-
-            btnLogin.BackColor = BakeryTheme.OliveGreen;
-            btnLogin.ForeColor = Color.White;
-            btnLogin.Font = BakeryTheme.ButtonFont;
-
-            btnCancel.BackColor = BakeryTheme.WarmBrown;
-            btnCancel.ForeColor = Color.White;
-            btnCancel.Font = BakeryTheme.ButtonFont;
+            BakeryTheme.ApplyTheme(this);
         }
 
         private void btnLogin_Click(object sender, EventArgs e)

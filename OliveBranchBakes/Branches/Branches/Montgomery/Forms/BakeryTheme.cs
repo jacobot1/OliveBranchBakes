@@ -9,16 +9,112 @@ namespace OliveBranchBakes.Branches.Montgomery.Forms
 {
     public static class BakeryTheme
     {
-        public static Color Cream = Color.FromArgb(254, 252, 246);
-        public static Color OliveGreen = Color.FromArgb(85, 107, 47);
-        public static Color WarmBrown = Color.FromArgb(92, 64, 51);
-        public static Color HoneyGold = Color.FromArgb(218, 165, 32);
-        public static Color LightBeige = Color.FromArgb(245, 240, 230);
+        //colors from google doc as well as an alert color
+        public static Color Maroon = Color.FromArgb(146, 49, 49);
+        public static Color LighterRed = Color.FromArgb(205, 77, 76);
+        public static Color Grayish = Color.FromArgb(227, 221, 208);
         public static Color DangerAlert = Color.FromArgb(178, 34, 34);
 
-        public static Font HeaderFont = new Font("Segoe UI", 16F, FontStyle.Bold);
-        public static Font SubHeaderFont = new Font("Segoe UI", 12F, FontStyle.Bold);
-        public static Font BodyFont = new Font("Segoe UI", 11F, FontStyle.Regular);
-        public static Font ButtonFont = new Font("Segoe UI", 11F, FontStyle.Bold);
+        //Changes fonts for headers and buttons and stuff to Yu Gothic
+        public static Font HeaderFont = new Font("Yu Gothic", 18F, FontStyle.Bold);
+        public static Font SubHeaderFont = new Font("Yu Gothic", 12F, FontStyle.Bold);
+        public static Font BodyFont = new Font("Yu Gothic", 11F, FontStyle.Regular);
+        public static Font ButtonFont = new Font("Yu Gothic", 11F, FontStyle.Bold);
+        public static Font AllergyFont = new Font("Yu Gothic", 11F, FontStyle.Bold | FontStyle.Underline);
+
+        public static void ApplyTheme(Form form)
+        {
+            form.BackColor = Maroon;
+            form.ForeColor = Color.White;
+            form.Font = BodyFont;
+            form.Text = "Olive Branch Bakes - Montgomery";
+
+            StyleControls(form.Controls, form);
+        }
+
+        private static void StyleControls(Control.ControlCollection controls, Form form)
+        {
+            foreach (Control ctrl in controls)
+            {
+                string name = ctrl.Name.ToLower();
+                string text = ctrl.Text.ToLower();
+
+                if (ctrl is Button btn)
+                {
+                    btn.BackColor = Grayish;
+                    btn.ForeColor = LighterRed;
+                    btn.FlatStyle = FlatStyle.Flat;
+                    btn.FlatAppearance.BorderColor = LighterRed;
+                    btn.FlatAppearance.BorderSize = 2;
+
+                    //back to console button stability
+                    if (btn.Height < 34)
+                    {
+                        btn.Height = 34;
+                        btn.Font = new Font("Yu Gothic", 9.5F, FontStyle.Bold);
+                    }
+                    else
+                    {
+                        btn.Font = ButtonFont;
+                    }
+                }
+                else if (ctrl is Label || ctrl is CheckBox || ctrl is RadioButton || ctrl is GroupBox)
+                {
+                    //mian page headers
+                    if (name.Contains("title") && !name.Contains("sub") && !name.Contains("menu") && !name.Contains("tray") || name.Contains("header"))
+                    {
+                        ctrl.Font = HeaderFont;
+                        ctrl.ForeColor = Color.White;
+
+                        //recenter
+                        if (form.Name == "WelcomeForm")
+                            ctrl.Left = (form.ClientSize.Width - ctrl.Width) / 2;
+                    }
+                    //allergy labels and check boxes
+                    else if (name.Contains("allergy") || name.Contains("allergies") || text.Contains("allergy") || text.Contains("allergies"))
+                    {
+                        ctrl.Font = AllergyFont;
+
+                        if (ctrl.Parent != null && ctrl.Parent.BackColor == Grayish)
+                            ctrl.ForeColor = DangerAlert;
+                        else
+                            ctrl.ForeColor = Color.White;
+                    }
+                    //subheaders and totals
+                    else if (name.Contains("subtitle") || name.Contains("heading") || name.Contains("menutitle") || name.Contains("traytitle") || name.Contains("total") || name.Contains("queue"))
+                    {
+                        ctrl.Font = SubHeaderFont;
+                        ctrl.ForeColor = Color.White;
+
+                        if (form.Name == "WelcomeForm" && name.Contains("subtitle"))
+                            ctrl.Left = (form.ClientSize.Width - ctrl.Width) / 2;
+                    }
+                    //regular labels
+                    else
+                    {
+                        ctrl.Font = BodyFont;
+                        ctrl.ForeColor = Color.White;
+                    }
+                }
+                else if (ctrl is TextBox || ctrl is ListBox || ctrl is NumericUpDown)
+                {
+                    ctrl.Font = BodyFont;
+                    ctrl.BackColor = Grayish;
+                    ctrl.ForeColor = Maroon;
+                }
+                else if (ctrl is Panel || ctrl is FlowLayoutPanel || ctrl is TableLayoutPanel)
+                {
+                    if (name.Contains("allergy") || ctrl.BackColor == Grayish)
+                        ctrl.BackColor = Grayish;
+                    else
+                        ctrl.BackColor = Maroon;
+                }
+
+                if (ctrl.HasChildren)
+                {
+                    StyleControls(ctrl.Controls, form);
+                }
+            }
+        }
     }
 }

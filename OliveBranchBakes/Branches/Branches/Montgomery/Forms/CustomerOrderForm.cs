@@ -17,45 +17,12 @@ namespace OliveBranchBakes.Branches.Montgomery.Forms
         public CustomerOrderForm()
         {
             InitializeComponent();
-            ApplyTheme();
             LoadCatalog();
+            BakeryTheme.ApplyTheme(this);
         }
 
         private void CustomerOrderForm_Load(object sender, EventArgs e)
         {
-        }
-
-        private void ApplyTheme()
-        {
-            this.BackColor = BakeryTheme.Cream;
-
-            lblHeader.Font = BakeryTheme.HeaderFont;
-            lblHeader.ForeColor = BakeryTheme.WarmBrown;
-
-            pnlAllergyNotice.BackColor = BakeryTheme.LightBeige;
-            lblAllergyWarning.Font = BakeryTheme.ButtonFont;
-            lblAllergyWarning.ForeColor = BakeryTheme.DangerAlert;
-
-            lblMenuTitle.Font = BakeryTheme.SubHeaderFont;
-            lblMenuTitle.ForeColor = BakeryTheme.WarmBrown;
-
-            lblTrayTitle.Font = BakeryTheme.SubHeaderFont;
-            lblTrayTitle.ForeColor = BakeryTheme.WarmBrown;
-
-            lblSubtotal.Font = BakeryTheme.SubHeaderFont;
-            lblSubtotal.ForeColor = BakeryTheme.WarmBrown;
-
-            btnAddToCart.BackColor = BakeryTheme.OliveGreen;
-            btnAddToCart.ForeColor = Color.White;
-            btnAddToCart.Font = BakeryTheme.ButtonFont;
-
-            btnProceed.BackColor = BakeryTheme.OliveGreen;
-            btnProceed.ForeColor = Color.White;
-            btnProceed.Font = BakeryTheme.ButtonFont;
-
-            btnBack.BackColor = BakeryTheme.WarmBrown;
-            btnBack.ForeColor = Color.White;
-            btnBack.Font = BakeryTheme.ButtonFont;
         }
 
         private void LoadCatalog()
